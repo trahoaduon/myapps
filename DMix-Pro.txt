@@ -1,4 +1,4 @@
-1.5.1
-https://drive.google.com/drive/folders/128XO2rR1pFb4VhXQOiCEgtIw7124-JTV?usp=sharing
+1.6.0.0
+https://apps.microsoft.com/detail/9MXN4NS7HB6N
 https://www.dmix.io.vn/
-Cập nhật mới:<br> - Tối ưu, tăng tốc cài đặt phần mềm. <br> - Bổ sung tính năng trộn đề từ nhiều file giống cấu trúc với nhau. <br>
+Cập nhật mới:<br> Nhận diện câu hỏi thông minh.<br>
