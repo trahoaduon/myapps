@@ -1,4 +1,4 @@
-1.6.0.0
+1.6.2.0
 https://apps.microsoft.com/detail/9MXN4NS7HB6N
 https://www.dmix.io.vn/
 Cập nhật mới:<br> Nhận diện câu hỏi thông minh.<br>
